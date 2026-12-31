@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 32320,
-    "path": "\\\\?\\C:\\github\\poiesis\\community-potable-standpipe\\dist\\community-potable-standpipe.10d",
+    "path": "\\/?/<workspace>/poiesis/community-potable-standpipe/dist/community-potable-standpipe.10d",
     "sha256": "af2188f05bc7057ee37a6725740ac293109dcc0ba4224ac698d03eead6da2be9"
   },
   "textures": {
