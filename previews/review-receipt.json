@@ -19,7 +19,7 @@
       0.6100000143051147,
       0.04999998211860657
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 3.211085557937622,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 32320,
-    "path": "\\/?/<workspace>/poiesis/community-potable-standpipe/dist/community-potable-standpipe.10d",
-    "sha256": "af2188f05bc7057ee37a6725740ac293109dcc0ba4224ac698d03eead6da2be9"
+    "bytes": 35136,
+    "path": "\\\\?\\C:\\github\\poiesis\\community-potable-standpipe\\dist\\community-potable-standpipe.10d",
+    "sha256": "31df410218010da544a80b53d61e5ad587cc3f9c7111b99b9fe3a82abe93ee36"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/community-potable-standpipe.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\community-potable-standpipe\\dist\\community-potable-standpipe.hmc",
+    "hmc_sha256": "d0b1a385aacdb30ad314f964d224314c35590baf0e5f2249f67342b07425c324",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 409087,
+      "bytes": 691895,
       "camera_distance_applied": 3.211085557937622,
       "camera_distance_requested": 3.211085557937622,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "068fff174194e029c46230ad7155a9f00beb87d5e77924d3bcfa49dfa63cc797",
-      "width": 2048
+      "height": 768,
+      "sha256": "9d65c12d8dd63d6724b0729739ad5126dc6c62559a0d41cfc88f9743b44c98ff",
+      "width": 768
     },
     {
-      "bytes": 226968,
+      "bytes": 673144,
       "camera_distance_applied": 3.211085557937622,
       "camera_distance_requested": 3.211085557937622,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5f0de07ed029056965ce4af95377138e302e6cc87dfd80ed5b9525714e3a90aa",
-      "width": 2048
+      "height": 768,
+      "sha256": "038146be0bf1b0efa285603606a46441f26dbb94f2833dd05222a2e4e9488498",
+      "width": 768
     },
     {
-      "bytes": 231804,
+      "bytes": 677176,
       "camera_distance_applied": 3.211085557937622,
       "camera_distance_requested": 3.211085557937622,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "50a8b48a0ee2dd68e273863a4ee802cea9b4fa8148c2d4552106408018e6f394",
-      "width": 2048
+      "height": 768,
+      "sha256": "5f95612a188164cbf0b841d35a1a22fe19ab81c42b02e15e46b5d56e477779e1",
+      "width": 768
     }
   ]
 }
