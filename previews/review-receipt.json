@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 35136,
-    "path": "\\\\?\\C:\\github\\poiesis\\community-potable-standpipe\\dist\\community-potable-standpipe.10d",
+    "path": "community-potable-standpipe/dist/community-potable-standpipe.10d",
     "sha256": "31df410218010da544a80b53d61e5ad587cc3f9c7111b99b9fe3a82abe93ee36"
   },
   "textures": {
     "asset_key": "outputs/community-potable-standpipe.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\community-potable-standpipe\\dist\\community-potable-standpipe.hmc",
+    "hmc_path": "community-potable-standpipe/dist/community-potable-standpipe.hmc",
     "hmc_sha256": "d0b1a385aacdb30ad314f964d224314c35590baf0e5f2249f67342b07425c324",
     "requested": 0,
     "resident": 0
